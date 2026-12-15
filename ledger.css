@@ -17,8 +17,8 @@ h1{font:900 clamp(1.8rem,5.2vw,2.6rem)/1.15 var(--serif);margin:0 0 .9rem}
 h2{font:700 1.15rem/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:2.2rem 0 .6rem;padding-top:1rem;border-top:1px solid var(--line)}
 .byline{font:600 .95rem/1.4 var(--sans);color:var(--dim);margin:0 0 1.6rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
 .byline b{color:var(--ink)}
-ul.nums{padding-left:1.2rem}
-ul.nums li{margin:.35rem 0}
+ul.nums,ol.nums{padding-left:1.2rem}
+ul.nums li,ol.nums li{margin:.35rem 0}
 blockquote{margin:1.2rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(--gold);font-style:italic}
 .share{margin:2.2rem 0;padding:1.1rem 1.2rem;background:var(--green);color:#fff;border-radius:8px;font:600 1.05rem/1.45 var(--sans)}
 .share button{margin-top:.7rem;font:700 1rem var(--sans);padding:.7rem 1.3rem;border:0;border-radius:999px;background:var(--gold);color:#1c1a10;cursor:pointer}
@@ -32,3 +32,5 @@ blockquote{margin:1.2rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(
 footer{margin-top:3rem;padding:1.6rem 16px 2.4rem;text-align:center;background:var(--green-deep);color:#e6ece7;font:400 .9rem/1.6 var(--sans)}
 footer a{color:var(--gold)}
 @media print{.mast,.share,footer{display:none}body{background:#fff;color:#000}}
+.share .btn{display:inline-block;margin-top:.7rem;font:700 1rem var(--sans);padding:.7rem 1.3rem;border-radius:999px;background:var(--gold);color:#1c1a10;text-decoration:none}
+.sources a{color:inherit}
