@@ -3,3 +3,4 @@ Allow: /
 
 User-agent: facebookexternalhit
 Allow: /
+Sitemap: https://pineywoodsledger.com/sitemap.xml
