@@ -80,5 +80,6 @@
 <script>
 document.getElementById("share").addEventListener("click",function(){var d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){document.getElementById("share").textContent="Link copied"})}});
 </script>
+<a class="give" href="https://easttexaslegacycoalition.org/donate" aria-label="Donate to the East Texas Legacy Coalition"><span aria-hidden="true">&#128150;</span>Donate</a>
 </body>
 </html>
