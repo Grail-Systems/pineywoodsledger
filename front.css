@@ -55,3 +55,5 @@ footer{background:var(--deep);color:#e6ece7;text-align:center;padding:1.6rem 16p
 @media print{.wx{display:none}}
 
 [hidden]{display:none!important}
+.row .st+.stack{border-top:1px solid var(--line);padding-top:1.2rem}.stack .st+.st{border-top:1px solid var(--line);padding-top:1.2rem;margin-top:1.2rem}
+@media(min-width:800px){.row .st+.stack{border-top:0;padding-top:0}.stack .st+.st{border-top:1px solid var(--line);padding-top:1.2rem}}
