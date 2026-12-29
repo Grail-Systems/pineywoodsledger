@@ -1,0 +1,36 @@
+/* The Pineywoods Ledger: every page but the front page. Loads after front.css, which holds the shared masthead, menu, weather bar and footer. */
+.mast .name{display:block;font:900 clamp(2.2rem,8.6vw,4.6rem)/1.05 var(--serif);color:var(--gold);margin:.35rem 0 .3rem}
+.menu a[aria-current]{color:var(--gold)}
+main.wrap{max-width:46rem;padding:1.4rem 16px 2.5rem;font-size:1.12rem;line-height:1.65}
+main p{margin:0 0 1.1rem}
+main a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.kicker{display:block;border-top:3px solid var(--green);padding-top:.7rem;margin:0 0 .7rem;font:700 .95rem/1.2 var(--sans);color:var(--gi)}
+.kicker a{text-decoration:none}
+main h1{font:900 clamp(1.75rem,5.2vw,2.9rem)/1.1 var(--serif);margin:0 0 .9rem;text-wrap:pretty}
+main h2{font:900 1.35rem/1.15 var(--serif);border-top:3px solid var(--green);padding-top:.7rem;margin:2.2rem 0 .8rem;clear:none}
+main h3{font:700 1.2rem/1.22 var(--serif)}
+.byline{font:600 .92rem/1.4 var(--sans);color:var(--dim);margin:0 0 1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.byline b{color:var(--ink)}
+.intro{font-size:1.18rem;line-height:1.5;color:#3b4740}
+ul.nums,ol.nums{padding-left:1.2rem;margin:0 0 1.1rem}ul.nums li,ol.nums li{margin:.4rem 0}
+blockquote{margin:1.3rem 0;padding:.1rem 0 .1rem 1.1rem;border-left:4px solid var(--gold);font-style:italic}
+figure img{height:auto}figcaption{font:400 .85rem/1.4 var(--sans);color:var(--dim);margin-top:.4rem}
+.sources{font:400 .95rem/1.55 var(--sans);color:var(--dim)}ul.sources{padding-left:1.2rem}.sources li{margin:.4rem 0}
+.share,.ask{margin:2.2rem 0;padding:1.2rem;background:var(--green);color:#fff;font:400 1.05rem/1.5 var(--sans)}.share{font-weight:600}
+.ask b{color:var(--gold);font-size:1.12rem}
+.share button,.share .btn,.ask .btn{display:inline-block;margin:.8rem 0 .2rem;font:700 1rem/1.2 var(--sans);padding:.75rem 1.2rem;border:0;background:var(--gold);color:#1c1a10;text-decoration:none;cursor:pointer}
+.ask .tipline{display:block;margin-top:.8rem;font-size:.95rem}.ask .tipline a{color:var(--gold)}
+.card{display:block;text-decoration:none;border-top:1px solid var(--line);padding:1.2rem 0;margin:0}h1+.card{border-top:0;padding-top:.2rem}
+.card i{display:block;font:700 .84rem/1.2 var(--sans);color:var(--gi);margin-bottom:.35rem}
+.card b{display:block;font:700 1.45rem/1.2 var(--serif);text-wrap:pretty}
+.card:hover b,.card:focus-visible b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.card span{display:block;color:#3b4740;font:400 1.02rem/1.45 var(--body);margin-top:.45rem}
+.card em{display:block;font:600 .84rem/1.3 var(--sans);color:var(--dim);margin-top:.5rem}
+.rcpt,.wx-card{border:0;border-top:1px solid var(--line);border-radius:0;padding:1.1rem 0;margin:0;font:400 1rem/1.5 var(--sans)}
+.rcpt h3{margin:0 0 .6rem}.rcpt dl{display:grid;grid-template-columns:8.5rem 1fr;gap:.35rem .8rem;margin:0}.rcpt dt{font-weight:700;color:var(--dim);font-size:.9rem}.rcpt dd{margin:0}
+.ellie-pic{float:right;width:130px;height:130px;border-radius:50%;border:4px solid var(--gold);object-fit:cover;margin:.9rem 0 1rem 1.2rem}.ellie-pic~h2{clear:both}
+.give{position:fixed;right:12px;bottom:12px;z-index:50;display:flex;flex-direction:column;align-items:center;text-decoration:none;font:700 .8rem/1 var(--sans);color:var(--ink);text-shadow:0 0 4px var(--paper),0 0 4px var(--paper),0 0 4px var(--paper)}
+.give span{font-size:2.4rem;line-height:1;text-shadow:none;filter:drop-shadow(0 3px 5px rgba(0,0,0,.3))}
+footer{padding-bottom:5.5rem}
+@media(max-width:520px){.rcpt dl{grid-template-columns:1fr}.rcpt dt{padding-top:.4rem}.ellie-pic{width:96px;height:96px}}
+@media print{.mast,.menu,.wx,.share,.ask,.give,footer{display:none}body{background:#fff;color:#000}}
