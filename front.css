@@ -1,0 +1,57 @@
+/* The Pineywoods Ledger: front page only. Other pages use ledger.css. */
+:root{--green:#163a2b;--deep:#0f2a1f;--green-deep:#0f2a1f;--gold:#d9ae4a;--redbud:#d98bb3;--gi:#7d5f16;--paper:#faf7ef;--ink:#1c2620;--dim:#56635b;--line:#d8d0ba;--serif:"Playfair Display",Georgia,serif;--body:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.5 var(--body)}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}
+.pv{background:#fff3c9;color:#1c2620;text-align:center;font:600 .85rem/1.3 var(--sans);padding:.5rem 16px}
+.mast{background:var(--green);color:#fff;text-align:center;padding:0 16px 1.2rem}
+.dl{max-width:74rem;margin:0 auto 1.1rem;padding:.55rem 0;display:flex;justify-content:space-between;gap:.3rem 1rem;flex-wrap:wrap;font:600 .85rem/1.3 var(--sans);border-bottom:1px solid rgba(217,174,74,.4)}
+.ut{display:flex;gap:1.1rem}.ut a{color:var(--gold)}
+.small{display:block;font:600 .74rem/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.mast h1{font:900 clamp(2.2rem,8.6vw,4.6rem)/1.05 var(--serif);color:var(--gold);margin:.35rem 0 .3rem}
+.tag{font:italic 700 1.1rem/1.3 var(--serif);color:var(--redbud)}
+.menu{background:var(--deep);display:flex;overflow-x:auto;padding:0 10px;border-top:3px solid var(--gold);scrollbar-width:none}.menu::-webkit-scrollbar{display:none}
+.menu a{flex:none;color:#fff;font:700 .9rem/1 var(--sans);padding:.95rem .75rem}
+main{max-width:74rem;margin:0 auto;padding:1.4rem 16px 2rem}
+h2{font:900 1.35rem/1.1 var(--serif);margin:0}h3{margin:0;font:700 1.2rem/1.22 var(--serif);text-wrap:pretty}
+.st p{margin:.45rem 0 0;color:#3b4740;font-size:1.02rem;line-height:1.45}.st em{display:block;font:600 .84rem/1.3 var(--sans);color:var(--dim);margin-top:.5rem}
+.st i{display:block;font:700 .84rem/1.2 var(--sans);color:var(--gi);margin-bottom:.35rem}.st a:hover h3,.st a:focus-visible h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.st img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:.7rem;border:1px solid var(--line)}
+.cap{display:block;font:400 .8rem/1.35 var(--sans);color:var(--dim);margin-top:.4rem}
+.lead h3{font-weight:900;font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.1}.lead p{font-size:1.18rem}.lead img{aspect-ratio:auto;background:#fff}
+.side .st{padding:1.05rem 0;border-top:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;border-top:3px solid var(--green);padding:.6rem 0 .9rem}.sh a{font:700 .9rem/1 var(--sans);color:var(--gi);padding:.4rem 0}
+.sec,.agenda{margin-top:2.2rem}.slimrow{margin-top:1.3rem}
+.row{display:grid;gap:1.3rem}.row .st+.st{border-top:1px solid var(--line);padding-top:1.2rem}.slimrow .st:first-child{border-top:1px solid var(--line);padding-top:1.2rem}
+.agenda ul{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;font:400 1.02rem/1.4 var(--sans)}.agenda li{display:grid;grid-template-columns:4.2rem 1fr}.agenda li b{color:var(--gi);font-weight:700}.agenda strong{display:block}
+.tip{margin-top:2.6rem;background:var(--green);color:#fff;padding:1.2rem;display:flex;gap:1.1rem;align-items:center;font-family:var(--sans)}.tip img{width:84px;height:84px;border-radius:50%;border:3px solid var(--gold);flex:none}.tip b{font-size:1.15rem}.tip p{margin:.3rem 0 0}.tip a{color:var(--gold);overflow-wrap:anywhere}
+.about{color:var(--dim);margin:1.8rem auto 0;max-width:46rem;text-align:center}
+footer{background:var(--deep);color:#e6ece7;text-align:center;padding:1.6rem 16px 2rem;font:400 .92rem/1.8 var(--sans)}footer a{color:var(--gold)}
+@media(min-width:800px){.menu{justify-content:center}.top{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:2.2rem}.side{border-left:1px solid var(--line);padding-left:2.2rem}.side .st:first-child{border-top:0;padding-top:0}
+.three .row{grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}.two .row{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2rem}.row .st+.st,.slimrow .st:first-child{border-top:0;padding-top:0}.slimrow{border-top:1px solid var(--line);padding-top:1.2rem}.agenda ul{grid-template-columns:repeat(3,1fr);gap:2rem}}
+.side .st{padding-bottom:1.05rem}.top>.side{margin-top:1.2rem}
+@media(min-width:800px){.top>.side{margin-top:0}.sec.two:not(.op) .st.big{display:block}.sec.two:not(.op) .st.big img{aspect-ratio:16/9}.sec.two:has(.big) .st:not(.big) h3{font-size:1.5rem;line-height:1.18}}
+/* Dec. 17, 2026: build step 3 (weather bar) */
+.wx{background:var(--green-deep);border-bottom:1px solid rgba(217,174,74,.35);font:400 .86rem/1.35 var(--sans);color:#e6ece7}
+.wx-in{max-width:60rem;margin:0 auto;padding:.45rem 16px;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:.25rem 1.1rem;min-height:1.3rem}
+.wx-label{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.74rem;color:var(--gold)}
+.wx-when{font-weight:600;opacity:.85}
+.wx-town b{font-weight:700;color:#fff}
+.wx a{color:var(--gold);text-decoration:none}.wx a:hover{text-decoration:underline}
+.wx-alert{display:block;background:#9b1c1c;color:#fff!important;text-align:center;font:700 .95rem/1.35 var(--sans);padding:.55rem 16px}
+.wx-alert:hover{background:#7f1414}
+.wx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.wx-card{border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:8px;padding:1rem 1.1rem;margin:0 0 1rem;font:400 1rem/1.5 var(--sans)}
+.wx-card h3{font:700 1.2rem/1.2 var(--serif);margin:0 0 .5rem}
+.wx-alertcard.hot{border-left-color:#9b1c1c}
+.wx-meta{color:var(--dim);font-size:.9rem;margin:.4rem 0}
+.wx-head{font-weight:700}
+.wx-text{white-space:pre-line}
+.wx-do{font-weight:600}
+.wx-periods{list-style:none;padding:0;margin:.6rem 0}
+.wx-periods li{display:grid;grid-template-columns:7.5rem 3.5rem 1fr;gap:.4rem;padding:.3rem 0;border-top:1px solid var(--line)}
+.wx-t{font-weight:700}
+.wx-none{font:400 1rem/1.5 var(--sans);color:var(--dim)}
+.wx-safety{font:600 .95rem/1.5 var(--sans);margin:.4rem 0 1rem}
+@media (max-width:520px){.wx-short,.wx-when{display:none}.wx-in{gap:.2rem .8rem}.wx-periods li{grid-template-columns:6.5rem 3rem 1fr}}
+@media print{.wx{display:none}}
+
+[hidden]{display:none!important}
